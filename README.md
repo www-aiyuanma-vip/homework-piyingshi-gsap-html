@@ -83,6 +83,7 @@
 
 ## 二、标准目录和备注
 
+```text
 homework-piyingshi-gsap-html/
 ├── index.html                          门户首页：开幕、运镜主张、三道门
 ├── origin.html                         溯源章：夜路四站与民间对照
@@ -133,6 +134,7 @@ homework-piyingshi-gsap-html/
         ├── stage/                      朱红帘、开合态与三场幕心
         ├── gallery/                    细读特写与幕景
         └── future/                     当代展场新画幅
+```
 ---
 
 ## 获取完整源码
